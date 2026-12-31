@@ -6,7 +6,7 @@ declare(strict_types=1);
  * Rector configuration — XOOPS module DevOps baseline.
  *
  * Generated from the baseline template for profile: XOOPS 4.0 / PHP 8.4+
- * Overlay version: 1.2.0  (do not edit the marker line below)
+ * Overlay version: 1.3.0  (do not edit the marker line below)
  * xoops-overlay:profile=40x
  *
  * @see https://getrector.com/documentation/config-configuration
