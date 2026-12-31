@@ -1,0 +1,13 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Access to property \$ownerId on an unknown class XoopsModules\\Toolshed\\ToolBorrowed\.$#'
+			identifier: class.notFound
+			count: 1
+			path: preloads/toolshed.php
+
+		-
+			message: '#^Parameter \$event of method VolunteersToolshedPreload\:\:eventToolshedToolBorrowed\(\) has invalid type XoopsModules\\Toolshed\\ToolBorrowed\.$#'
+			identifier: class.notFound
+			count: 1
+			path: preloads/toolshed.php
