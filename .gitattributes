@@ -31,7 +31,7 @@
 /.git-blame-ignore-revs export-ignore
 /composer.lock          export-ignore
 
-# Private folders, in case one was added by force. Deeper down, 01 and 02 can be folders of the module.
+# Private folders, in case one was added by force. Files in a deeper 01 or 02 that Git already has stay in the package.
 00                       export-ignore
 /01                      export-ignore
 /02                      export-ignore

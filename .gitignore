@@ -9,7 +9,7 @@
 # Ignore only local working-copy overrides below — never use *.neon (too broad).
 # Leading "/" anchors a pattern to the module root.
 
-# --- Private folders: never tracked, never published ---
+# --- Private folders: never tracked, never published. At every level on purpose, so no leading "/" ---
 00/
 01/
 02/

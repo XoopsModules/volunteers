@@ -13,6 +13,12 @@ includes:
 
 parameters:
     level: 8
+    # Percent of the places with a type in the code. A type in a comment does not count, and tests do not need one.
+    type_coverage:
+        return: 0
+        param: 0
+        property: 0
+        constant: 0
     tmpDir: .build/phpstan-tests
 
     phpVersion: 80400

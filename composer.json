@@ -36,7 +36,8 @@
         "phpunit/phpunit": "^13.5",
         "rector/rector": "^2.0",
         "xoops/rector-xoops": "^1.0@alpha",
-        "xoops/xmf": "^2.0@alpha"
+        "xoops/xmf": "^2.0@alpha",
+        "tomasvotruba/type-coverage": "^2.5"
     },
     "scripts": {
         "analyse": "phpstan analyse --configuration=phpstan.neon.dist --memory-limit=512M",
