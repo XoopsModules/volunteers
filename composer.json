@@ -33,7 +33,7 @@
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-deprecation-rules": "^2.0",
         "phpstan/phpstan-strict-rules": "^2.0",
-        "phpunit/phpunit": "^11.5",
+        "phpunit/phpunit": "^13.5",
         "rector/rector": "^2.0",
         "xoops/rector-xoops": "^1.0@alpha",
         "xoops/xmf": "^2.0@alpha"
@@ -61,7 +61,7 @@
         ],
         "test:unit": "phpunit --configuration=phpunit.xml.dist --testsuite Unit",
         "test:integration": "@php .xoops-ci/integration.php",
-        "test:coverage": "phpunit --coverage-clover=.build/coverage/clover.xml",
+        "test:coverage": "phpunit --configuration=phpunit.xml.dist --coverage-clover=.build/coverage/clover.xml",
         "analyse:tests": "phpstan analyse --configuration=phpstan-tests.neon.dist --memory-limit=512M",
         "lint": "@php .xoops-ci/check.php lint",
         "check:module": "@php .xoops-ci/check.php module",

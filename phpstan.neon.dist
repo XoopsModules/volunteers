@@ -1,6 +1,6 @@
 # PHPStan configuration — XOOPS module DevOps baseline.
 # Generated from the baseline template for profile: XOOPS 4.0 / PHP 8.4+
-# Overlay version: 1.3.0
+# Overlay version: 1.4.1
 # xoops-overlay:profile=40x
 #
 # Copy to phpstan.neon to override locally; the .dist file stays in sync with the baseline.
@@ -67,7 +67,7 @@ parameters:
               - include/*
 
         # Files of XOOPS itself are not here.
-        - '#^Path in (require|include)(_once)?\(\) "/(class|Frameworks|include|kernel|language|modules|themes|uploads|xoops_\w+|\w+\.php)#'
+        - '#^Path in (require|include)(_once)?\(\) "/((class|Frameworks|include|kernel|language|modules|themes|uploads|xoops_\w+)/|\w+\.php")#'
 
         - identifier: variable.implicitArray
           message: '#Implicit array creation .* \$modversion #'

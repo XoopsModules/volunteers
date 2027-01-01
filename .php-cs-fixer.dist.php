@@ -8,7 +8,7 @@ declare(strict_types=1);
  * Single source of truth for code style across all XOOPS modules.
  * (StyleCI and Pint are intentionally NOT used; CS-Fixer is the one engine.)
  *
- * Overlay version: 1.3.0
+ * Overlay version: 1.4.1
  * xoops-overlay:profile=40x
  *
  * @see https://cs.symfony.com
@@ -31,7 +31,10 @@ return (new PhpCsFixer\Config())
         'blank_line_after_opening_tag' => false,
         'linebreak_after_opening_tag'  => false,
         'array_syntax'                 => ['syntax' => 'short'],
-        'binary_operator_spaces'       => ['default' => 'single_space'],
+        // Aligned = and => stay as they are. Both ways are fine.
+        'binary_operator_spaces'       => ['default' => 'at_least_single_space'],
+        // fn() without a space, function () with one: the way of PER, the successor of PSR-12
+        'function_declaration'         => ['closure_fn_spacing' => 'none'],
         'blank_line_before_statement'  => ['statements' => ['break', 'continue', 'declare', 'return', 'throw', 'try']],
         'cast_spaces'                  => ['space' => 'single'],
         'class_attributes_separation'  => ['elements' => ['method' => 'one']],
@@ -39,7 +42,6 @@ return (new PhpCsFixer\Config())
         'declare_strict_types'         => false,
         'method_argument_space'        => ['on_multiline' => 'ensure_fully_multiline'],
         'no_unused_imports'            => true,
-        'not_operator_with_successor_space' => true,
         'ordered_imports'              => ['sort_algorithm' => 'alpha'],
         'phpdoc_scalar'                => true,
         'phpdoc_single_line_var_spacing' => true,
@@ -47,6 +49,7 @@ return (new PhpCsFixer\Config())
         'single_quote'                 => true,
         'single_trait_insert_per_statement' => true,
         'trailing_comma_in_multiline'  => true,
-        'unary_operator_spaces'        => true,
+        // !$x and ! $x are both fine
+        'unary_operator_spaces'        => ['only_dec_inc' => true],
     ])
     ->setFinder($finder);

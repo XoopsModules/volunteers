@@ -9,6 +9,11 @@
 # Ignore only local working-copy overrides below — never use *.neon (too broad).
 # Leading "/" anchors a pattern to the module root.
 
+# --- Private folders: never tracked, never published ---
+00/
+01/
+02/
+
 # --- IDE / editor ---
 /.idea/
 /.vscode/
