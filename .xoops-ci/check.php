@@ -68,7 +68,7 @@ if ($mode === 'lint') {
             }
         }
         if (! is_file($file) || ! filesize($file)) {
-            $errors[] = 'The version in xoops_version.php is ' . $version . ', so an update of the module looks for sql/' . basename($file) . '. This file is missing or empty.';
+            $errors[] = 'The version in xoops_version.php is ' . $match[1] . ', so an update of the module looks for sql/' . basename($file) . '. This file is missing or empty.';
         }
     }
     if (PHP_VERSION_ID < $config['phpVersion']) {

@@ -31,6 +31,12 @@
 /.git-blame-ignore-revs export-ignore
 /composer.lock          export-ignore
 
+# Private folders, in case one was added by force. Deeper down, 01 and 02 can be folders of the module.
+00                       export-ignore
+/01                      export-ignore
+/02                      export-ignore
+/CONTRIBUTING.md         export-ignore
+/.codeclimate.yml        export-ignore
 /.xoops-devops.json      export-ignore
 /.xoops-ci               export-ignore
 /phpstan-tests.neon.dist export-ignore

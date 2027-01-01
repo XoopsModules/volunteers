@@ -1,5 +1,5 @@
 # EditorConfig — XOOPS module DevOps baseline. https://editorconfig.org
-# xoops-overlay:profile=40x
+# xoops-overlay:shared
 root = true
 
 [*]

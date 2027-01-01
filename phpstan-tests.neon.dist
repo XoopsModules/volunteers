@@ -65,7 +65,7 @@ parameters:
               - include/*
 
         # Files of XOOPS itself are not here.
-        - '#^Path in (require|include)(_once)?\(\) "/(class|Frameworks|include|kernel|language|modules|themes|uploads|xoops_\w+|\w+\.php)#'
+        - '#^Path in (require|include)(_once)?\(\) "/((class|Frameworks|include|kernel|language|modules|themes|uploads|xoops_\w+)/|\w+\.php")#'
 
         - identifier: variable.implicitArray
           message: '#Implicit array creation .* \$modversion #'
