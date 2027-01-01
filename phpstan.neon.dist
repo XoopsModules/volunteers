@@ -1,6 +1,6 @@
 # PHPStan configuration — XOOPS module DevOps baseline.
 # Generated from the baseline template for profile: XOOPS 4.0 / PHP 8.4+
-# Overlay version: 1.4.1
+# Overlay version: 1.5.0
 # xoops-overlay:profile=40x
 #
 # Copy to phpstan.neon to override locally; the .dist file stays in sync with the baseline.
@@ -13,6 +13,12 @@ includes:
 
 parameters:
     level: 8
+    # Percent of the places with a type in the code. A type in a comment does not count, and tests do not need one.
+    type_coverage:
+        return: 100
+        param: 100
+        property: 100
+        constant: 100
     tmpDir: .build/phpstan
 
     phpVersion: 80400
