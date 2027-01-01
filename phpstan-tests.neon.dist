@@ -58,6 +58,15 @@ parameters:
         # XOOPS injects these as superglobals at runtime; analysis can't see the assignment.
         - '#Variable \$xoops(DB|User|Module|ModuleConfig|Tpl|Security|Config|Logger|Option)? might not be defined#'
 
+        # The pages of a module get variables from an included header.php. PHPStan does not follow it.
+        - message: '#^Variable \$\w+ might not be defined\.$#'
+          paths:
+              - admin/*
+              - include/*
+
+        # Files of XOOPS itself are not here.
+        - '#^Path in (require|include)(_once)?\(\) "/(class|Frameworks|include|kernel|language|modules|themes|uploads|xoops_\w+|\w+\.php)#'
+
         - identifier: variable.implicitArray
           message: '#Implicit array creation .* \$modversion #'
           path: xoops_version.php

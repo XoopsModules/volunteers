@@ -1,6 +1,6 @@
 # PHPStan configuration — XOOPS module DevOps baseline.
 # Generated from the baseline template for profile: XOOPS 4.0 / PHP 8.4+
-# Overlay version: 1.2.0
+# Overlay version: 1.3.0
 # xoops-overlay:profile=40x
 #
 # Copy to phpstan.neon to override locally; the .dist file stays in sync with the baseline.
@@ -59,6 +59,15 @@ parameters:
     ignoreErrors:
         # XOOPS injects these as superglobals at runtime; analysis can't see the assignment.
         - '#Variable \$xoops(DB|User|Module|ModuleConfig|Tpl|Security|Config|Logger|Option)? might not be defined#'
+
+        # The pages of a module get variables from an included header.php. PHPStan does not follow it.
+        - message: '#^Variable \$\w+ might not be defined\.$#'
+          paths:
+              - admin/*
+              - include/*
+
+        # Files of XOOPS itself are not here.
+        - '#^Path in (require|include)(_once)?\(\) "/(class|Frameworks|include|kernel|language|modules|themes|uploads|xoops_\w+|\w+\.php)#'
 
         - identifier: variable.implicitArray
           message: '#Implicit array creation .* \$modversion #'

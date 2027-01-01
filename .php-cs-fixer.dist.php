@@ -8,7 +8,7 @@ declare(strict_types=1);
  * Single source of truth for code style across all XOOPS modules.
  * (StyleCI and Pint are intentionally NOT used; CS-Fixer is the one engine.)
  *
- * Overlay version: 1.2.0
+ * Overlay version: 1.3.0
  * xoops-overlay:profile=40x
  *
  * @see https://cs.symfony.com
